@@ -31,7 +31,7 @@
  * There is no contention modeling or even support for serialization latency.
  * This is a basic model that should be extended as appropriate.
  */
-
+#include <cstdint>
 #include <string>
 #include <unordered_map>
 
